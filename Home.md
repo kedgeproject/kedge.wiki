@@ -1,1 +1,1 @@
-Welcome to the kedge wiki!
+There's not a lot here at the moment, but check out the [Next Big Thing(s)](https://github.com/kedgeproject/kedge/wiki/The-Next-Big-Thing(s)) in-store for Kedge!
